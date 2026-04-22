@@ -1,0 +1,78 @@
+2026-04-23 02:12:22,604 - INFO - Script started
+2026-04-23 02:12:38,007 - INFO - Script started
+2026-04-23 02:13:28,750 - INFO - Script started
+2026-04-23 02:20:43,081 - INFO - Script started
+2026-04-23 02:20:43,198 - INFO - Config loaded: None
+2026-04-23 02:21:49,195 - INFO - Script started
+2026-04-23 02:21:49,220 - INFO - Config loaded: None
+2026-04-23 02:22:27,042 - INFO - Script started
+2026-04-23 02:22:27,071 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-23 02:26:12,497 - INFO - Script started
+2026-04-23 02:26:12,527 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-23 02:26:12,527 - INFO - Config validation passed
+2026-04-23 02:34:05,686 - INFO - Script started
+2026-04-23 02:34:05,751 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-23 02:34:05,751 - INFO - Config validation passed
+2026-04-23 02:43:48,034 - INFO - Script started
+2026-04-23 02:43:48,061 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-23 02:43:48,061 - INFO - Config validation passed
+2026-04-23 02:44:05,114 - INFO - Script started
+2026-04-23 02:44:05,139 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-23 02:44:05,139 - INFO - Config validation passed
+2026-04-23 02:47:23,068 - INFO - Script started
+2026-04-23 02:47:23,095 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-23 02:47:23,096 - INFO - Config validation passed
+2026-04-23 02:52:58,265 - INFO - Script started
+2026-04-23 02:52:58,292 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-23 02:52:58,292 - INFO - Config validation passed
+2026-04-23 02:56:54,505 - INFO - Script started
+2026-04-23 02:56:54,533 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-23 02:56:54,533 - INFO - Config validation passed
+2026-04-23 03:05:53,974 - INFO - Script started
+2026-04-23 03:05:54,002 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-23 03:05:54,002 - INFO - Config validation passed
+2026-04-23 03:21:42,204 - INFO - Script started
+2026-04-23 03:21:42,205 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-23 03:21:42,205 - INFO - Config validation passed
+2026-04-23 03:21:42,253 - INFO - CSV loaded and cleaned
+2026-04-23 03:21:42,254 - INFO - CSV validation passed. Rows: 10000
+2026-04-23 03:21:42,255 - INFO - Rolling mean calculated
+2026-04-23 03:21:42,258 - INFO - NaN values dropped
+2026-04-23 03:21:42,258 - INFO - Signal column created
+2026-04-23 03:21:42,260 - INFO - Metrics written successfully
+2026-04-23 03:23:16,607 - INFO - Script started
+2026-04-23 03:23:16,608 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-23 03:23:16,609 - INFO - Config validation passed
+2026-04-23 03:23:16,659 - INFO - CSV loaded and cleaned
+2026-04-23 03:23:16,660 - INFO - CSV validation passed. Rows: 10000
+2026-04-23 03:23:16,661 - INFO - Rolling mean calculated
+2026-04-23 03:23:16,664 - INFO - NaN values dropped
+2026-04-23 03:23:16,665 - INFO - Signal column created
+2026-04-23 03:23:16,667 - INFO - Metrics written successfully
+2026-04-23 03:23:55,067 - INFO - Script started
+2026-04-23 03:23:55,068 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-23 03:23:55,068 - INFO - Config validation passed
+2026-04-23 03:23:55,117 - INFO - CSV loaded and cleaned
+2026-04-23 03:23:55,118 - INFO - CSV validation passed. Rows: 10000
+2026-04-23 03:23:55,119 - INFO - Rolling mean calculated
+2026-04-23 03:23:55,122 - INFO - NaN values dropped
+2026-04-23 03:23:55,124 - INFO - Signal column created
+2026-04-23 03:23:55,125 - INFO - Metrics written successfully
+2026-04-23 04:23:31,185 - INFO - Script started
+2026-04-23 04:23:31,187 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-23 04:23:31,187 - INFO - Config validation passed
+2026-04-23 04:23:31,259 - INFO - CSV loaded and cleaned
+2026-04-23 04:23:31,259 - INFO - CSV validation passed. Rows: 10000
+2026-04-23 04:23:31,261 - INFO - Rolling mean calculated
+2026-04-23 04:23:31,266 - INFO - NaN values dropped
+2026-04-23 04:23:31,267 - INFO - Signal column created
+2026-04-23 04:23:31,269 - INFO - Metrics written successfully
+2026-04-23 04:31:08,257 - INFO - Script started
+2026-04-23 04:31:08,258 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-23 04:31:08,258 - INFO - Config validation passed
+2026-04-23 04:31:08,308 - INFO - CSV loaded and cleaned
+2026-04-23 04:31:08,308 - INFO - CSV validation passed. Rows: 10000
+2026-04-23 04:31:08,309 - INFO - Rolling mean calculated
+2026-04-23 04:31:08,312 - INFO - NaN values dropped
+2026-04-23 04:31:08,313 - INFO - Signal column created
+2026-04-23 04:31:08,315 - INFO - Metrics written successfully
